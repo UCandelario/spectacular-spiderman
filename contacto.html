@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Contacto — The Spectacular Spider-Man</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Formulario accesible para contactar al equipo del sitio de fans de The Spectacular Spider-Man.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+        <div class="branding">
+            <a href="index.html" aria-label="Inicio The Spectacular Spider-Man">
+                <img src="images/logo.svg" alt="Logotipo The Spectacular Spider-Man" width="160" height="150">
+            </a>
+        </div>
+
+        <button class="menu-toggle" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú">
+            <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="menu-principal" class="main-nav" aria-label="Secciones principales">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="episodios.html">Episodios</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+            <div class="cta">
+                <a class="btn btn-primary" href="episodios.html#temporadas">Temporadas</a>
+                <button id="themeToggle" class="btn btn-ghost" aria-pressed="false"
+                    aria-label="Cambiar tema claro/oscuro">Tema</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <h1>Contacto</h1>
+        <p>Escríbenos tus dudas o aporta información verificada sobre episodios, doblaje, o estado de la serie.</p>
+
+        <form class="contact-form" novalidate aria-describedby="form-help">
+            <p id="form-help">Los campos marcados con <span aria-hidden="true">*</span> son requeridos.</p>
+
+            <div class="field">
+                <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-required="true">
+                <small id="err-nombre" class="error" role="alert"></small>
+            </div>
+
+            <div class="field">
+                <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-required="true"
+                    inputmode="email">
+                <small id="err-email" class="error" role="alert"></small>
+            </div>
+
+            <div class="field">
+                <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+                <textarea id="mensaje" name="mensaje" rows="5" required aria-required="true"></textarea>
+                <small id="err-mensaje" class="error" role="alert"></small>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+            <p class="sr-only" id="status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>Proyecto académico accesible de fans. No oficial.</p>
+        <ul class="footer-links" role="list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="episodios.html#temporadas">Temporadas</a></li>
+        </ul>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+
+</html>
